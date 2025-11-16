@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+saved_models/*.h5
+saved_models/*.keras
+logs/
+uploads/
+*.png
+*.jpg
+*.jpeg
+*.dcm
+*.tif
+*.tiff
+
+# Data directories (uncomment if needed)
+# medical_image_detection/data/
+
+# Model files (large)
+*.h5
+*.keras
+*.pb
+
+# Training logs
+*.log
+*.csv
+
+# TensorBoard
+events.out.tfevents.*
+
+# Temporary files
+tmp/
+temp/
+get-pip.py
+
+# Test outputs
+test_outputs/
+predictions/
+visualizations/
